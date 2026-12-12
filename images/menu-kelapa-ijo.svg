@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ddf6e2"/>
+      <stop offset="55%" stop-color="#f5fbef"/>
+      <stop offset="100%" stop-color="#e2f2d5"/>
+    </linearGradient>
+    <linearGradient id="wood2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d7b282"/>
+      <stop offset="100%" stop-color="#b98b55"/>
+    </linearGradient>
+    <radialGradient id="ijoBody" cx="36%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#6bd649"/>
+      <stop offset="52%" stop-color="#2c8c33"/>
+      <stop offset="100%" stop-color="#145421"/>
+    </radialGradient>
+    <radialGradient id="pinkHusk" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#f79ca5"/>
+      <stop offset="70%" stop-color="#df5b6d"/>
+      <stop offset="100%" stop-color="#b6374b"/>
+    </radialGradient>
+    <radialGradient id="water2" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#f0fcff"/>
+      <stop offset="100%" stop-color="#bfeaf4"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="600" fill="url(#bg2)"/>
+  <circle cx="115" cy="105" r="76" fill="#fff0a8" opacity="0.45"/>
+
+  <!-- Tropical leaves backdrop -->
+  <g fill="#1c7a38" opacity="0.26">
+    <path d="M-10,470 Q110,330 220,395 Q100,450 -10,470Z"/>
+    <path d="M610,450 Q480,320 375,390 Q495,435 610,450Z"/>
+    <path d="M470,40 Q560,110 595,210 Q515,150 470,40Z"/>
+  </g>
+
+  <!-- Wood table -->
+  <rect x="0" y="425" width="600" height="175" fill="url(#wood2)"/>
+  <ellipse cx="300" cy="482" rx="158" ry="28" fill="#4f3314" opacity="0.25"/>
+
+  <!-- Kelapa Ijo outer green body -->
+  <path d="M156,262 C146,380 202,478 300,482 C398,478 454,380 444,262 C436,195 376,158 300,158 C224,158 164,195 156,262Z" fill="url(#ijoBody)"/>
+
+  <!-- Cut green rim -->
+  <ellipse cx="300" cy="202" rx="116" ry="38" fill="#4ab344" stroke="#226825" stroke-width="3"/>
+  <!-- Signature Kelapa Ijo pinkish-red fiber ring -->
+  <ellipse cx="300" cy="202" rx="102" ry="32" fill="url(#pinkHusk)"/>
+  <!-- White coconut meat ring -->
+  <ellipse cx="300" cy="203" rx="80" ry="24" fill="#fffdf6"/>
+  <!-- Chilled coconut water -->
+  <ellipse cx="300" cy="204" rx="66" ry="18" fill="url(#water2)"/>
+  <ellipse cx="300" cy="204" rx="44" ry="10" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.7"/>
+
+  <!-- Natural green leaf & highlights -->
+  <path d="M188,288 C186,348 206,396 234,430" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.26"/>
+  <g fill="#dff7ff" opacity="0.88">
+    <circle cx="218" cy="312" r="5"/>
+    <circle cx="235" cy="346" r="3.5"/>
+    <circle cx="382" cy="318" r="4.5"/>
+    <circle cx="366" cy="364" r="3.5"/>
+    <circle cx="304" cy="408" r="4"/>
+  </g>
+</svg>
