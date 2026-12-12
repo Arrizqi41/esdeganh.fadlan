@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Es Degan Hj. Fadlan — Pesan Segar Online &amp; WhatsApp</title>
+  <link rel="icon" type="image/png" href="logo_es_degan_hj_fadlan_v7_final_revised.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Toast Notification -->
+  <div id="toast-box" class="toast hidden"></div>
+
+  <!-- =========================================================
+       PUBLIC CUSTOMER STOREFRONT
+       ========================================================= -->
+  <div id="shop-view">
+    <header class="navbar">
+      <div class="navbar-inner">
+        <a href="#katalog" class="brand">
+          <img src="logo_es_degan_hj_fadlan_v7_final_revised.png" alt="Logo Es Degan Hj. Fadlan" class="brand-logo">
+          <div>
+            <div class="brand-title" data-store-name>Es Degan Hj. Fadlan</div>
+            <div class="brand-sub">Degan Muda Asli • Pesan Online &amp; WhatsApp</div>
+          </div>
+        </a>
+        <div class="nav-actions">
+          <button type="button" id="btn-open-cart" class="btn btn-primary btn-sm cart-btn">
+            <span>Keranjang</span>
+            <span id="nav-cart-count" class="cart-badge">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill">🥥 100% Kelapa Muda Segar Pilihan</div>
+          <h1 class="hero-title">Segarnya <span class="highlight">Es Degan Hj. Fadlan</span>, Tinggal Klik Langsung Jadi!</h1>
+          <p id="hero-tagline" class="hero-desc">Segarnya Degan Muda Asli, Bikin Hari Makin Fresh!</p>
+          <div class="hero-cta">
+            <a href="#katalog" class="btn btn-primary btn-lg">Pilih Menu Sekarang</a>
+            <a id="hero-wa-direct" href="#" target="_blank" rel="noopener" class="btn btn-wa btn-lg">
+              <svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.79 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.18-4.96-4.38-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.71.81 2 .95.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+              <span>Chat WhatsApp</span>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <span>📍 <span id="store-address-label">Jl. Raya Utama No. 77</span></span>
+            <span>🕒 <span id="store-hours-label">09.00 - 21.00 WIB</span></span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-mascot-card">
+            <img src="logo_es_degan_hj_fadlan_v7_final_revised.png" alt="Maskot Es Degan Hj. Fadlan" class="hero-mascot-img">
+            <div class="hero-float-tag">Pesan Website ➔ Otomatis ke WhatsApp</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="container" id="katalog">
+      <div class="flow-strip">
+        <div class="flow-step">
+          <div class="flow-num">1</div>
+          <div>
+            <h4>Pilih Menu &amp; Atur Rasa</h4>
+            <p>Atur takaran gula &amp; es sesuai selera kamu.</p>
+          </div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">2</div>
+          <div>
+            <h4>Kirim ke WhatsApp Toko</h4>
+            <p>Struk pesanan rapi langsung masuk ke WA kami.</p>
+          </div>
+        </div>
+        <div class="flow-step">
+          <div class="flow-num">3</div>
+          <div>
+            <h4>Diracik Segar &amp; Siap Nikmati</h4>
+            <p>Degan dikupas dadakan, bisa ambil di booth atau diantar!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Menu Segar Hari Ini</h2>
+          <p class="section-sub">Semua diracik dadakan dari kelapa muda pilihan. Bisa ambil sendiri atau antar!</p>
+        </div>
+      </div>
+
+      <div class="menu-controls">
+        <div id="category-tabs" class="pill-tabs"></div>
+        <div class="search-box">
+          <span class="search-ico">🔍</span>
+          <input type="text" id="menu-search" placeholder="Cari varian es degan...">
+        </div>
+      </div>
+
+      <div id="menu-grid" class="menu-grid"></div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong data-store-name style="font-size:1.05rem;">Es Degan Hj. Fadlan</strong>
+          <div style="font-size:0.84rem;opacity:0.85;margin-top:4px;">Kelapa Muda Segar Pilihan • Buka Setiap Hari</div>
+        </div>
+        <div class="footer-links">
+          <a id="footer-wa-btn" href="#" target="_blank" rel="noopener" class="btn btn-wa btn-sm">
+            <svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.79 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.18-4.96-4.38-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.71.81 2 .95.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+            <span>Pesan / Tanya via WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a id="floating-wa-btn" href="#" target="_blank" rel="noopener" class="wa-fab" aria-label="Chat WhatsApp Es Degan Hj. Fadlan">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.79 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.18-4.96-4.38-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.71.81 2 .95.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+      <span class="wa-fab-label">Chat WhatsApp</span>
+    </a>
+
+    <!-- Sticky Mobile Cart Bar -->
+    <div id="mobile-cart-bar" class="mobile-cart-bar hidden">
+      <div>
+        <strong id="mobile-cart-qty">0 item</strong>
+        <span style="opacity:0.8;font-size:0.85rem;"> • Klik untuk checkout WA</span>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;">
+        <strong id="mobile-cart-total">Rp 0</strong>
+        <span class="btn btn-gold btn-sm" style="padding:5px 12px;">Checkout</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       DRAWERS & CUSTOMER MODALS
+       ========================================================= -->
+  <!-- Cart Drawer -->
+  <div id="cart-drawer-backdrop" class="drawer-backdrop hidden">
+    <div class="drawer">
+      <div class="drawer-header">
+        <h3>Keranjang Pesanan 🥥</h3>
+        <button type="button" id="btn-close-cart" class="icon-btn">✕</button>
+      </div>
+      <div id="cart-drawer-items" class="drawer-body"></div>
+      <div class="drawer-footer">
+        <div class="summary-row total" style="margin-bottom:12px;">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">Rp 0</span>
+        </div>
+        <button type="button" id="btn-open-checkout" class="btn btn-wa btn-lg btn-block">
+          <svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.79 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.18-4.96-4.38-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.71.81 2 .95.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+          <span>Lanjut Checkout via WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Product Customization Modal -->
+  <div id="customize-modal" class="backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 id="cust-title">Menu</h3>
+          <div id="cust-price" style="font-weight:800;color:var(--emerald-700);font-size:0.95rem;">Rp 0</div>
+        </div>
+        <button type="button" id="btn-close-cust" class="icon-btn">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>Level Gula</label>
+          <div class="radio-pills">
+            <label class="radio-pill"><input type="radio" name="cust-sugar" value="Normal" checked><span>Normal</span></label>
+            <label class="radio-pill"><input type="radio" name="cust-sugar" value="Less Sugar"><span>Less Sugar</span></label>
+            <label class="radio-pill"><input type="radio" name="cust-sugar" value="Tanpa Gula"><span>Tanpa Gula (Murni)</span></label>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Level Es</label>
+          <div class="radio-pills">
+            <label class="radio-pill"><input type="radio" name="cust-ice" value="Normal" checked><span>Normal</span></label>
+            <label class="radio-pill"><input type="radio" name="cust-ice" value="Extra Es"><span>Extra Es</span></label>
+            <label class="radio-pill"><input type="radio" name="cust-ice" value="Less Es"><span>Less Es</span></label>
+            <label class="radio-pill"><input type="radio" name="cust-ice" value="Tanpa Es"><span>Tanpa Es</span></label>
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Jumlah</label>
+            <input type="number" id="cust-qty" class="form-control" min="1" value="1">
+          </div>
+          <div class="form-group">
+            <label>Catatan (Opsional)</label>
+            <input type="text" id="cust-note" class="form-control" placeholder="Daging kelapa yang lembut ya...">
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" id="btn-cust-add" class="btn btn-primary btn-block">Tambah ke Keranjang</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkout-modal" class="backdrop hidden">
+    <div class="modal-card modal-lg">
+      <div class="modal-header">
+        <h3>Checkout &amp; Kirim ke WhatsApp</h3>
+        <button type="button" id="btn-close-checkout" class="icon-btn">✕</button>
+      </div>
+      <form id="checkout-form" class="modal-body">
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Nama Lengkap *</label>
+            <input type="text" id="co-name" class="form-control" placeholder="Contoh: Raka Pratama" required>
+          </div>
+          <div class="form-group">
+            <label>Nomor WhatsApp Aktif *</label>
+            <input type="tel" id="co-phone" class="form-control" placeholder="081234567890" required>
+          </div>
+          <div class="form-group full">
+            <label>Tipe Pesanan</label>
+            <div class="radio-pills">
+              <label class="radio-pill"><input type="radio" name="co-type" value="Ambil Sendiri" checked><span>Ambil Sendiri di Booth</span></label>
+              <label class="radio-pill"><input type="radio" name="co-type" value="Antar"><span>Diantar ke Alamat</span></label>
+            </div>
+          </div>
+          <div id="co-address-group" class="form-group full hidden">
+            <label>Alamat Pengiriman Lengkap *</label>
+            <textarea id="co-address" class="form-control" rows="2" placeholder="Nama jalan, nomor rumah, patokan..."></textarea>
+          </div>
+          <div class="form-group full">
+            <label>Metode Pembayaran</label>
+            <div class="radio-pills">
+              <label class="radio-pill"><input type="radio" name="co-payment" value="QRIS" checked><span>QRIS</span></label>
+              <label class="radio-pill"><input type="radio" name="co-payment" value="Tunai/COD"><span>Tunai / COD</span></label>
+              <label class="radio-pill"><input type="radio" name="co-payment" value="Transfer Bank"><span>Transfer Bank</span></label>
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Tahu Es Degan Hj. Fadlan dari mana?</label>
+            <select id="co-source" class="form-control">
+              <option value="Instagram">Instagram</option>
+              <option value="TikTok">TikTok</option>
+              <option value="Teman">Rekomendasi Teman</option>
+              <option value="Lewat Lokasi">Lewat Lokasi / Booth</option>
+              <option value="Website">Website / Google</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Catatan Pesanan (Opsional)</label>
+            <input type="text" id="co-notes" class="form-control" placeholder="Diambil jam 14.00 / es dipisah...">
+          </div>
+        </div>
+
+        <div class="summary-box">
+          <div class="summary-row"><span>Subtotal Menu</span><strong id="co-subtotal">Rp 0</strong></div>
+          <div class="summary-row"><span>Ongkos Kirim</span><strong id="co-ongkir">Rp 0</strong></div>
+          <div class="summary-row total"><span>Total Bayar</span><span id="co-total">Rp 0</span></div>
+        </div>
+
+        <div style="margin-top:14px;">
+          <button type="submit" class="btn btn-wa btn-lg btn-block">
+            <svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.79 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.18-4.96-4.38-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.71.81 2 .95.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+            <span>Pesan Sekarang &amp; Kirim ke WhatsApp</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Order Receipt Modal -->
+  <div id="receipt-modal" class="backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Pesanan Siap Dikirim! 🎉</h3>
+        <button type="button" id="btn-close-receipt" class="icon-btn">✕</button>
+      </div>
+      <div class="modal-body">
+        <p style="margin-top:0;font-size:0.92rem;color:var(--text-muted);">
+          Detail pesanan Anda sudah siap dikirim ke <strong>WhatsApp Es Degan Hj. Fadlan</strong> untuk segera kami racik!
+        </p>
+        <div class="summary-box" style="margin-bottom:14px;">
+          <div class="summary-row"><span>No. Order</span><strong id="rcp-order-id">-</strong></div>
+          <div class="summary-row"><span>Pelanggan</span><strong id="rcp-customer">-</strong></div>
+          <div class="summary-row total"><span>Total</span><span id="rcp-total">Rp 0</span></div>
+        </div>
+        <label style="font-size:0.8rem;font-weight:700;color:var(--emerald-900);">Pratinjau Pesan WhatsApp:</label>
+        <pre id="rcp-wa-preview" style="background:#f4f7f5;border:1px solid var(--border);border-radius:10px;padding:12px;font-size:0.78rem;white-space:pre-wrap;max-height:190px;overflow-y:auto;margin:6px 0 14px;"></pre>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;">
+          <a id="rcp-open-wa" href="#" target="_blank" rel="noopener" class="btn btn-wa" style="flex:1;">
+            <svg class="wa-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm5.79 14.02c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.91-1.26-4.81-4.18-4.96-4.38-.15-.19-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.17.29.76 1.26 1.64 2.04 1.13 1.01 2.08 1.32 2.38 1.47.29.15.46.12.63-.07.17-.19.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.71.81 2 .95.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+            <span>Buka WhatsApp Sekarang</span>
+          </a>
+          <button type="button" id="rcp-copy-wa" class="btn btn-outline">Salin Teks WA</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (customer-only, classic defer for offline file:// compatibility) -->
+  <script defer src="js/data.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/storefront.js"></script>
+  <script defer>
+    window.addEventListener('DOMContentLoaded', function () {
+      window.EsDeganStorefront.init();
+    });
+  </script>
+</body>
+</html>
