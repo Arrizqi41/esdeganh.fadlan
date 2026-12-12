@@ -1,12 +1,12 @@
 /* =========================================================
-   Es Degan Hj. Fadlan — Konfigurasi Toko & Menu Siap Hosting
+   Es Degan H. Fadlan — Konfigurasi Toko & Menu Siap Hosting
    Dihasilkan otomatis dari Admin Pribadi
    ========================================================= */
 (function (global) {
   'use strict';
 
   var DEFAULT_SETTINGS = {
-  "storeName": "Es Degan Hj. Fadlan",
+  "storeName": "Es Degan H. Fadlan",
   "tagline": "Segarnya Degan Muda Asli, Bikin Hari Makin Fresh!",
   "whatsappNumber": "6281259391486",
   "address": "jln gotong royong no 117 babat lamongan (depan ugd puskesmaas babat)",
